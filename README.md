@@ -2,6 +2,8 @@
 
 A Windows x64 utility for decrypting and unpacking Fortnite executables. Select a file through the built-in file picker or use the command-line interface to inspect, decrypt, and export it.
 
+**Scope:** For packed Fortnite executables newer than v30.00. Already-unpacked executables are not supported. Support for every build in this range is not guaranteed.
+
 **Works with the latest Fortnite release tested: v43.11, build 60803671 (November 27, 2026).**
 
 ## Download
