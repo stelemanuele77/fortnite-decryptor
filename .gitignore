@@ -1,0 +1,14 @@
+build/
+sample-inspection/
+__pycache__/
+download-tools/
+latest-test/
+version-tests/
+dist/
+*.exe
+*.dll
+*.bin
+*.manifest
+*.zip
+*-validation.json
+test-results.txt
