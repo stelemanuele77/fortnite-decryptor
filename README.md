@@ -1,6 +1,6 @@
 # Fortnite Decryptor
 
-Experimental Windows x64 C++ reconstruction of an existing EacStaticUnpacker binary. This is independently written source based on reverse engineering, not the original source or an official Epic Games product.
+A Windows x64 tool for decrypting and unpacking supported Fortnite executables. It verifies decrypted pages and saves the unpacked executable to a new file.
 
 ## Using the release
 
@@ -47,6 +47,6 @@ Start with `unpack_file()` in `src/main.cpp`. It coordinates container decoding,
 
 ## Distribution contents
 
-Only the reconstruction source, synthetic tests, build configuration, and documentation are included. Game executables, extracted game code, downloaded dependencies, and account credentials are excluded.
+Only the application source, synthetic tests, build configuration, and documentation are included. Game executables, extracted game code, downloaded dependencies, and account credentials are excluded.
 
 No license has been selected for this source distribution yet.

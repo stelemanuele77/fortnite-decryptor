@@ -1,4 +1,4 @@
-// Independent C++ reconstruction; see README.md for format and compatibility limits.
+// Fortnite executable unpacker; see README.md for usage and compatibility limits.
 #include <windows.h>
 #include <commdlg.h>
 #include <bcrypt.h>
